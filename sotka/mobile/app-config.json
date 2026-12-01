@@ -22,6 +22,7 @@
     "is_no_key_button_visible": false,
     "is_smart_routing_enabled": true,
     "is_mobile_free_mode_v1_enabled": false,
+    "is_change_server_enabled": true,
     "support_chat_url": "https://sotka.cloud/support",
     "hybrid_storefront_country_codes": ["*"],
     "hybrid_storefront_geo_ip_country_codes": ["*"],
