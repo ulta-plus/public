@@ -60,7 +60,7 @@ spec:
         - name: site
           image:
             reference: "{{ .Values.image.data }}:{{ .Values.image.tag }}"
-            pullPolicy: {{ .Values.image.pullPolicy }}
+            pullPolicy: Always
         - name: nginx-conf
           configMap:
             name: {{ .Values.projectName }}-nginx
