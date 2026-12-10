@@ -20,7 +20,7 @@
   "advMaxVersionChrome": "8.11.21",
   "advMaxVersionFirefox": "1.0.0",
   "mediaMinVersion": "8.11.21",
-  "mediaMaxVersionChrome": "8.11.21",
+  "mediaMaxVersionChrome": "8.11.22",
   "mediaMaxVersionFirefox": "1.0.0",
   "androidAppUrl": "https://uboost.download/",
   "availablePaymentMethods": ["sbp", "card"],
