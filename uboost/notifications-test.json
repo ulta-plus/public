@@ -21,17 +21,5 @@
       "text": "Закрыть",
       "action": "dismiss"
     }
-  },
-  {
-    "id": "uboost-box-new-year-1",
-    "title": "Смотрите YouTube так же легко на ТВ",
-    "description": "Новогодняя скидка 20% по промокоду на приставку Юбуст BOX",
-    "button": {
-      "text": "Подробнее",
-      "action": "open_url",
-      "url": "https://uboost.store/new-year?utm_source=ext"
-    },
-    "audience": "all",
-    "lang": "ru"
   }
 ]
