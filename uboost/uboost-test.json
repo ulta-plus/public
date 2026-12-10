@@ -88,25 +88,25 @@
   "premiumBannerPeriodInMinutes": 5,
   "preRollIntervalInMinutes": 10,
   "beforeStartMediaIntervalInMinutes": 10,
-  "preRollUrl": "https://uubb.website/static/test_pre-roll.html",
+  "preRollUrl": "https://uubb.website/static/test_pre-roll.html?sound=1",
   "preRollUrl_v2": {
-    "base": "https://uubb.website/static/test_pre-roll.html",
-    "eu": "https://uubb.website/static/test_pre-roll.html"
+    "base": "https://uubb.website/static/test_pre-roll.html?sound=1",
+    "eu": "https://uubb.website/static/test_pre-roll.html?sound=1"
   },
   "beforeStartMediaUrls": {
-    "base": "https://uubb.website/static/test_pre-roll.html",
-    "eu": "https://uubb.website/static/test_pre-roll.html"
+    "base": "https://uubb.website/static/test_pre-roll.html?sound=1",
+    "eu": "https://uubb.website/static/test_pre-roll.html?sound=1"
   },
   "midRollIntervalInMinutes": 10,
   "midpointMediaIntervalInMinutes": 10,
-  "midRollUrl": "https://uubb.website/static/test_mid-roll.html",
+  "midRollUrl": "https://uubb.website/static/test_mid-roll.html?sound=1",
   "midRollUrl_v2": {
-    "base": "https://uubb.website/static/test_mid-roll.html",
-    "eu": "https://uubb.website/static/test_mid-roll.html"
+    "base": "https://uubb.website/static/test_mid-roll.html?sound=1",
+    "eu": "https://uubb.website/static/test_mid-roll.html?sound=1"
   },
   "midpointMediaUrls": {
-    "base": "https://uubb.website/static/test_mid-roll.html",
-    "eu": "https://uubb.website/static/test_mid-roll.html"
+    "base": "https://uubb.website/static/test_mid-roll.html?sound=1",
+    "eu": "https://uubb.website/static/test_mid-roll.html?sound=1"
   },
   "sidebarAdsUrl": "https://uubb.website/static/sidebar.html",
   "sidebarAdsUrl_v2": {
