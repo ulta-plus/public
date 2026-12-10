@@ -1,4 +1,10 @@
 {
+  "currency": {
+    "en": 0.012,
+    "tr": 0.62,
+    "hy": 4.35,
+    "ka": 0.031
+  },
   "naruzhu": {
     "default": {
       "fields": {
