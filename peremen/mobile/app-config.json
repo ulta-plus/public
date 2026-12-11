@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.prmn.website",
+    "api_base_urls": ["https://api.prmn.website", "https://api.pevriqo.net", "https://api.pervilo.org", "https://api.pevio.xyz"],
     "default_vpn_protocol": "AWG",
     "is_vpn_protocol_selector_enabled": false,
     "is_mobile_free_mode_v1_enabled": true,

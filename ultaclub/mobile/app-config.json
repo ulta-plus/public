@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.newult.space",
+    "api_base_urls": ["https://api.newult.space", "https://api.awul.net", "https://api.ultio.org", "https://api.ulviora.xyz"],
     "default_vpn_protocol": "AWG",
     "tg_bot": "ulta_ops_bot",
     "tg_key_bot": "ultaclub_bot",

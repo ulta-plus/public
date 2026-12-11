@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.newubst.space",
+    "api_base_urls": ["https://api.newubst.space", "https://api.awub.net", "https://api.ubvio.org", "https://api.ubrix.xyz"],
     "vpn_connections": [
         {
             "country_code": "*",

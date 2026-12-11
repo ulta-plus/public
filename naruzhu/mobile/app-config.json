@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.newnrz.space",
+    "api_base_urls": ["https://api.newnrz.space", "https://api.awnr.net", "https://api.narvo.org", "https://api.navrilo.xyz"],
     "default_vpn_protocol": "VLESS",
     "tg_bot": "vpn_naruzhu_ops_bot",
     "tg_key_bot": "vpn_naruzhu_ops_bot",

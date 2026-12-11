@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.stkv.space",
+    "api_base_urls": ["https://api.stkv.space", "https://api.sovriqo.net", "https://api.sovio.org", "https://api.sovriqo.xyz"],
     "default_vpn_protocol": "AWG",
     "tg_bot": "sotka_install_bot",
     "tg_key_bot": "sotka_install_bot",

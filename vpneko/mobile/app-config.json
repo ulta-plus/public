@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.neko.homes",
+    "api_base_urls": ["https://api.neko.homes", "https://api.nekviro.net", "https://api.nekvo.org", "https://api.nevriqo.xyz"],
     "default_vpn_protocol": "AWG",
     "tg_bot": "vpneko_help_bot",
     "tg_key_bot": "VPNeko_help_bot",

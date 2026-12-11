@@ -1,5 +1,6 @@
 {
   "api_base_url": "https://api.newult.space",
+  "api_base_urls": ["https://api.newult.space", "https://api.awul.net", "https://api.ultio.org", "https://api.ulviora.xyz"],
   "guest_login_from_profile": false,
   "hybrid_paywall_config": {},
   "hybrid_storefront_country_codes_android": [
