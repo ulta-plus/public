@@ -1,5 +1,7 @@
 {
   "api_base_url": "https://api.awub.site",
+  "api_base_urls": ["https://api.awub.site", "https://api.awub.net", "https://api.ubvio.org", "https://api.ubrix.xyz"],
+  "api_domains_retry_max_pause_sec": 300,
   "check_change_server_timeout_sec": 3,
   "fallback_ad": {
     "fallback_url": "https://uubb.website/static/android_app_ads.html",
