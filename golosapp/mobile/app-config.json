@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.glss.online",
+    "tg_bot": "vpn_peremen_ops_bot",
     "vpn_connections": [
         {
             "country_code": "*",
