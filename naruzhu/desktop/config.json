@@ -1,5 +1,6 @@
 {
     "api_base_url": "https://api.newnrz.space",
+    "api_base_urls": ["https://api.newnrz.space", "https://api.awnr.net", "https://api.narvo.org", "https://api.navrilo.xyz"],
     "support_link": "https://telegram.me/vpn_naruzhu_ops_bot",
     "support_email": "help@vpn-naruzhu.com",
     "support_chat_url": "https://usenaruzhu.space/landing/support",
@@ -9,8 +10,8 @@
     "is_background_config_refresh_enabled": true,
     "config_refresh_interval_minutes": 10,
     "update_info": {
-        "available_version": "1.0.0.4",
-        "download_url": "https://storage.uubb.website/naruzhu_1.0.0.4.zip"
+        "available_version": "1.1.0.89",
+        "download_url": "https://storage.uubb.website/naruzhu-1.1.0.89.zip"
     },
     "settings": [
         {

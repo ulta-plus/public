@@ -1,5 +1,7 @@
 {
     "api_base_url": "https://api.newubst.space",
+    "api_base_urls": ["https://api.newubst.space", "https://api.awub.net", "https://api.ubvio.org", "https://api.ubrix.xyz"],
+    "supported_awg_version": "3.0",
     "support_link": "https://telegram.me/uboostv_ops_bot",
     "support_chat_url": "https://ubst.app/support/app",
     "support_email": "help@uboost.live",
@@ -7,10 +9,16 @@
     "is_background_config_refresh_enabled": true,
     "config_refresh_interval_minutes": 10,
     "update_info": {
-        "available_version": "1.0.0.7",
-        "download_url": "https://storage.uubb.website/uboost-1.0.0.7.zip"
+        "available_version": "1.1.0.89",
+        "download_url": "https://storage.uubb.website/uboost-1.1.0.89.zip"
     },
     "settings": [
+      {
+        "key": "local_route",
+        "type": "toggle",
+        "default_value": "true",
+        "title": "Локальная маршрутизация"
+      },
       {
         "key": "vpn_type",
         "type": "select",
@@ -50,8 +58,8 @@
             "relative_path_vless": "vless-api/v1/download-mihomo-config",
             "key_type": "uboost_vpn",
             "vpn_type": "awg",
-            "is_local_routing_available": false,
-            "local_routing_link": null
+            "is_local_routing_available": true,
+            "local_routing_link": "https://raw.githubusercontent.com/ulta-plus/public/refs/heads/main/naruzhu/desktop/local.json"
         }
     ]
 }
