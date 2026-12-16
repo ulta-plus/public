@@ -1,0 +1,29 @@
+{
+    "api_base_url": "https://api.imanvpn.com",
+    "default_vpn_protocol": "VLESS",
+    "default_vpn_protocol_free": "VLESS",
+    "vpn_connections": [
+        {
+            "country_code": "*",
+            "title": "Весь интернет",
+            "title_localized": {
+                "ru": "Весь интернет",
+                "en": "All internet"
+            },
+            "configuration_url": null,
+            "is_api_basic_auth_enabled": false,
+            "relative_path_vless": "client-api/v1/download-vless-key",
+            "anonymous_relative_path_vless": "client-api/v1/download-anonymous-vless-key"
+        }
+    ],
+    "is_vpn_protocol_selector_enabled": false,
+    "is_smart_routing_enabled": false,
+    "is_custom_routing_enabled": false,
+    "is_no_key_button_visible": false,
+    "is_mobile_free_mode_v1_enabled": false,
+    "is_change_server_enabled": false,
+    "is_quick_login_enabled": false,
+    "is_hybrid_paywall_enabled": false,
+    "is_whitelist_alert_enabled": false,
+    "is_mobile_app_review_enabled": false
+}
