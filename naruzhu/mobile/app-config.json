@@ -101,7 +101,7 @@
     "paywall_restore_button_text": "🔄 Восстановить подписки",
     "is_invite_code_on_login_enabled": true,
     "referral_program_config": {
-        "is_enabled": true,
+        "is_enabled": false,
         "localized_title": {
             "ru": "+30 дней доступа за друга",
             "en": "+30 days of access for a friend"

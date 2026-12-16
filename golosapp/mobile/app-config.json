@@ -1,5 +1,7 @@
 {
     "api_base_url": "https://api.glss.online",
+    "tg_bot": "golos_ops_bot",
+    "tg_key_bot": "golos_ops_bot",
     "vpn_connections": [
         {
             "country_code": "*",
@@ -34,13 +36,13 @@
     "free_time_minutes": 30,
     "is_mobile_app_review_enabled": false,
     "is_vpn_protocol_selector_enabled": false,
-    "privacy_policy_url": "https://golos.one/landing/docs/public_offer",
+    "privacy_policy_url": "https://golos.fit/landing/docs/public_offer",
     "free_show_ads_before_connect": true,
     "hybrid_storefront_country_codes": ["ru"],
-    "support_chat_url": "https://golos.one/landing/support",
-    "support_email": "help@golos.one",
+    "support_chat_url": "https://golos.fit/landing/support",
+    "support_email": "help@golos.fit",
     "is_invite_code_on_login_enabled": true,
-    "tos_url": "https://golos.one/landing/docs/public_offer",
+    "tos_url": "https://golos.fit/landing/docs/public_offer",
     "is_background_config_refresh_enabled": true,
     "config_refresh_interval_minutes": 720,
     "is_hybrid_paywall_enabled": true,
