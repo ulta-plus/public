@@ -115,5 +115,8 @@
   },
   "show-try-free-premium-trial-button": {
     "rollout": 1
+  },
+  "new-year-promo": {
+    "rollout": 1
   }
 }
