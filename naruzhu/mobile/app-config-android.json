@@ -1,6 +1,7 @@
 {
   "api_base_url": "https://api.newnrz.space",
   "api_base_urls": ["https://api.newnrz.space", "https://api.awnr.net", "https://api.narvo.org", "https://api.navrilo.xyz"],
+  "api_domains_retry_max_pause_sec": 300,
   "check_change_server_timeout_sec": 3,
   "guest_login_from_profile": false,
   "hybrid_paywall_config": {},

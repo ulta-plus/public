@@ -1,5 +1,7 @@
 {
   "api_base_url": "https://api.stkv.space",
+  "api_base_urls": ["https://api.stkv.space", "https://api.sovriqo.net", "https://api.sovio.org", "https://api.sovriqo.xyz"],
+  "api_domains_retry_max_pause_sec": 300,
   "guest_login_from_profile": false,
   "is_invite_code_on_login_enabled": true,
   "privacy_policy_url": "https://telegra.ph/Privacy-Policy-08-04-88",
