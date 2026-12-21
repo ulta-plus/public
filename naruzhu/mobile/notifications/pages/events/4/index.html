@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>С Новым годом!</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #0f1b33; color: #fff; font-family: -apple-system, system-ui, Roboto, "Segoe UI", sans-serif; }
+  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 56px 24px 32px; position: relative; overflow-x: hidden; }
+  .snow { position: absolute; inset: 0; pointer-events: none; background-image:
+    radial-gradient(2px 2px at 20% 15%, #fff8 50%, transparent 51%),
+    radial-gradient(3px 3px at 75% 10%, #fff6 50%, transparent 51%),
+    radial-gradient(2px 2px at 60% 35%, #fff5 50%, transparent 51%),
+    radial-gradient(3px 3px at 10% 55%, #fff4 50%, transparent 51%),
+    radial-gradient(2px 2px at 88% 60%, #fff6 50%, transparent 51%),
+    radial-gradient(2px 2px at 35% 80%, #fff4 50%, transparent 51%); }
+  main { position: relative; max-width: 420px; width: 100%; text-align: center; }
+  .icon { font-size: 64px; line-height: 1; margin-bottom: 20px; }
+  h1 { font-size: 28px; line-height: 1.2; margin-bottom: 12px; }
+  p { font-size: 16px; line-height: 1.5; color: #c9d3e6; margin-bottom: 12px; }
+  .promo { background: #1c2d52; border: 1px solid #2f4a80; border-radius: 16px; padding: 16px; margin: 20px 0 8px; }
+  .promo b { display: block; font-size: 22px; color: #ffd76a; margin-bottom: 6px; }
+  .promo p { margin: 0; color: #e3e9f5; }
+  .buttons { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; }
+  .btn { display: block; padding: 15px; border-radius: 12px; font-size: 16px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #ffd76a; color: #0f1b33; }
+  .btn-secondary { background: transparent; color: #fff; border: 1px solid #4a5f8a; }
+</style>
+</head>
+<body>
+<div class="snow"></div>
+<main>
+  <div class="icon">🎄</div>
+  <h1 data-en="Happy New Year!">С Новым годом!</h1>
+  <p data-en="Thank you for being with VPN Naruzhu this year">Спасибо, что были с VPN Наружу в этом году</p>
+  <p data-en="We wish you a stable internet connection and only good news in 2027">Желаем стабильного интернета и только хороших новостей в 2027</p>
+  <div class="buttons">
+    <a class="btn btn-primary" href="tvpndl://dashboard" data-en="Got it">Понятно</a>
+  </div>
+</main>
+<script>
+  // Язык устройства: русский по умолчанию, для остальных - английский
+  var lang = (navigator.language || 'ru').toLowerCase();
+  if (lang.indexOf('ru') !== 0) {
+    document.documentElement.lang = 'en';
+    document.querySelectorAll('[data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-en'); });
+    document.title = document.querySelector('h1').textContent;
+  }
+</script>
+</body>
+</html>
