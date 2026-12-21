@@ -1,2 +1,14 @@
 [
+  {
+    "id": "ny-1plus1-ru-2026",
+    "title": "Время новогодних подарков!",
+    "description": "С 16 декабря по 1 января — два года ЮБуста по цене одного.",
+    "lang": "ru",
+    "audience": "all",
+    "button": {
+      "text": "Забрать подарок",
+      "action": "open_extension_page",
+      "url": "/tariffs"
+    }
+  }
 ]
