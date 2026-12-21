@@ -3,54 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>С Новым годом!</title>
+<meta name="color-scheme" content="dark">
+<title>1+1 на годовые тарифы</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { background: #0f1b33; color: #fff; font-family: -apple-system, system-ui, Roboto, "Segoe UI", sans-serif; }
-  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 56px 24px 32px; position: relative; overflow-x: hidden; }
-  .snow { position: absolute; inset: 0; pointer-events: none; background-image:
-    radial-gradient(2px 2px at 20% 15%, #fff8 50%, transparent 51%),
-    radial-gradient(3px 3px at 75% 10%, #fff6 50%, transparent 51%),
-    radial-gradient(2px 2px at 60% 35%, #fff5 50%, transparent 51%),
-    radial-gradient(3px 3px at 10% 55%, #fff4 50%, transparent 51%),
-    radial-gradient(2px 2px at 88% 60%, #fff6 50%, transparent 51%),
-    radial-gradient(2px 2px at 35% 80%, #fff4 50%, transparent 51%); }
-  main { position: relative; max-width: 420px; width: 100%; text-align: center; }
-  .icon { font-size: 64px; line-height: 1; margin-bottom: 20px; }
-  h1 { font-size: 28px; line-height: 1.2; margin-bottom: 12px; }
-  p { font-size: 16px; line-height: 1.5; color: #c9d3e6; margin-bottom: 12px; }
-  .promo { background: #1c2d52; border: 1px solid #2f4a80; border-radius: 16px; padding: 16px; margin: 20px 0 8px; }
-  .promo b { display: block; font-size: 22px; color: #ffd76a; margin-bottom: 6px; }
-  .promo p { margin: 0; color: #e3e9f5; }
-  .buttons { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; }
-  .btn { display: block; padding: 15px; border-radius: 12px; font-size: 16px; font-weight: 600; text-decoration: none; }
-  .btn-primary { background: #ffd76a; color: #0f1b33; }
-  .btn-secondary { background: transparent; color: #fff; border: 1px solid #4a5f8a; }
+:root { --bg:#151515; --text:#fff; --muted:#8A8A8A; --card:#212121; --accent:#FF0000; --on-accent:#fff; --accent-icon:#FF3B3B; --btn-radius:24px; --card-radius:20px; --chip-radius:12px; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: Roboto, -apple-system, system-ui, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+/* место под крестик, его рисует аппка */
+.page { flex: 1; display: flex; flex-direction: column; padding: 52px 0 0; max-width: 480px; width: 100%; margin: 0 auto; }
+.hero { width: 100%; aspect-ratio: 1 / 1; max-height: 375px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.hero img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.content { padding: 24px 24px 0; }
+h1 { font-size: 24px; line-height: 30px; font-weight: 600; letter-spacing: -0.2px; }
+.lead { margin-top: 8px; font-size: 15px; line-height: 21px; color: var(--muted); }
+.badge { display: inline-block; margin-bottom: 12px; padding: 4px 10px; border-radius: var(--chip-radius); background: var(--accent); color: var(--on-accent); font-size: 13px; line-height: 18px; font-weight: 600; }
+.tips { margin-top: 28px; display: flex; flex-direction: column; gap: 8px; }
+.tips-title { font-size: 13px; line-height: 18px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 4px; }
+.tip { display: flex; gap: 14px; padding: 16px; background: var(--card); border-radius: var(--card-radius); color: inherit; text-decoration: none; }
+.tip-icon { flex: 0 0 24px; height: 24px; color: var(--accent-icon); }
+.tip-icon svg { width: 24px; height: 24px; display: block; }
+.tip b { display: block; font-size: 15px; line-height: 20px; font-weight: 600; }
+.tip span { display: block; margin-top: 4px; font-size: 14px; line-height: 19px; color: var(--muted); }
+.tip .arrow { margin-left: auto; align-self: center; color: var(--muted); font-size: 18px; }
+.footer { position: sticky; bottom: 0; margin-top: auto; padding: 32px 24px 24px; background: linear-gradient(to bottom, transparent, var(--bg) 28px); display: flex; flex-direction: column; gap: 8px; }
+.btn { display: flex; align-items: center; justify-content: center; height: 48px; border-radius: var(--btn-radius); font-size: 15px; font-weight: 600; text-decoration: none; }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-text { color: var(--text); font-weight: 500; }
+.after-only { display: none; }
+body.expired .promo-only { display: none; }
+body.expired .after-only { display: block; }
+body.expired .btn.after-only { display: flex; }
+
+.offer { position: relative; font-weight: 800; font-size: 168px; line-height: 1; letter-spacing: -4px; color: transparent;
+  -webkit-text-stroke: 2px #ff2a2a;
+  text-shadow: 0 0 6px rgba(255,0,0,.9), 0 0 18px rgba(255,0,0,.7), 0 0 42px rgba(255,0,0,.45), 0 0 90px rgba(255,0,0,.3); }
+.hero { aspect-ratio: 4 / 3; background: radial-gradient(circle at 50% 50%, rgba(255,0,0,.16), transparent 62%); }
+
 </style>
 </head>
-<body>
-<div class="snow"></div>
-<main>
-  <div class="icon">🎄</div>
-  <h1 data-en="Happy New Year!">С Новым годом!</h1>
-  <p data-en="Thank you for being with UBoost this year">Спасибо, что были с ЮБустом в этом году</p>
-  <div class="promo">
-    <b>1+1</b>
-    <p data-en="Until January 1: buy any yearly plan and get the second year as a gift">До 1 января при покупке любого годового тарифа второй год дарим</p>
+<body data-promo-until="2027-01-01T00:00:00+03:00">
+<div class="page">
+  <div class="hero promo-only"><div class="offer">1+1</div></div>
+  <div class="content">
+    <div class="promo-only">
+      <span class="badge" data-en="New Year offer">Новогодняя акция</span>
+      <h1 class="promo-only" data-en="1+1 on yearly plans">1+1 на годовые тарифы</h1>
+      <p class="lead" data-en="Pay for one year and get two. Any yearly plan works: for 1, 5 or 10 devices. Until January 1">Оплачиваете один год и получаете два. Подходит любой годовой тариф: на 1, 5 или 10 устройств. До 1&nbsp;января</p>
+    </div>
+    <div class="after-only">
+      <h1 class="after-only" data-en="Happy New Year!">С Новым годом!</h1>
+      <p class="lead" data-en="Thank you for being with UBoost. May everything load fast in the new year">Спасибо, что вы с Юбустом. Пусть в новом году все грузится быстро</p>
+    </div>
+    <div class="tips">
+      <div class="tips-title" data-en="Good to know">Полезное</div>
+    <div class="tip">
+      <div class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="2"/><path d="M6 18h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg></div>
+      <div><b data-en="One subscription for all devices">Одна подписка на все устройства</b><span data-en="Android, iOS, Android TV, PC and the browser extension. Sign in with the same email">Android, iOS, Android TV, ПК и расширение. Войдите по тому же email</span></div>
+    </div>
+    <div class="tip">
+      <div class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></div>
+      <div><b data-en="Smart routing">Умная маршрутизация</b><span data-en="Russian websites and services work directly, bypassing VPN. Turn it on in your profile">Российские сайты и сервисы работают напрямую, мимо VPN. Включается в профиле</span></div>
+    </div>
+    <a class="tip" href="https://ubst.app/main/support/app">
+      <div class="tip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <div><b data-en="Support">Поддержка</b><span data-en="Message us if something doesn't work">Напишите нам, если что-то не работает</span></div><i class="arrow">›</i>
+    </a>
+    </div>
   </div>
-  <div class="buttons">
-    <a class="btn btn-primary" href="tvpndl://payment" data-en="Choose a plan">Выбрать тариф</a>
-    <a class="btn btn-secondary" href="tvpndl://dashboard" data-en="Got it">Понятно</a>
+  <div class="footer">
+    <a class="btn btn-primary promo-only" href="tvpndl://payment" data-en="Choose a plan">Выбрать тариф</a>
+    <a class="btn btn-text promo-only" href="tvpndl://dashboard" data-en="Later">Позже</a>
+    <a class="btn btn-primary after-only" href="tvpndl://dashboard" data-en="Got it">Понятно</a>
   </div>
-</main>
+</div>
 <script>
-  // Язык устройства: русский по умолчанию, для остальных - английский
-  var lang = (navigator.language || 'ru').toLowerCase();
+(function () {
+  var q = new URLSearchParams(location.search);
+  // ?lang=ru|en и ?now=2027-01-02T00:00:00+03:00 - для проверки QA
+  var lang = (q.get('lang') || navigator.language || 'ru').toLowerCase();
   if (lang.indexOf('ru') !== 0) {
     document.documentElement.lang = 'en';
-    document.querySelectorAll('[data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-en'); });
-    document.title = document.querySelector('h1').textContent;
+    document.querySelectorAll('[data-en]').forEach(function (el) { el.innerHTML = el.getAttribute('data-en'); });
   }
+  var now = q.get('now') ? new Date(q.get('now')) : new Date();
+  if (now >= new Date(document.body.getAttribute('data-promo-until'))) {
+    document.body.classList.add('expired');
+  }
+  document.title = (document.body.classList.contains('expired')
+    ? document.querySelector('h1.after-only') : document.querySelector('h1.promo-only')).textContent;
+})();
 </script>
 </body>
 </html>
