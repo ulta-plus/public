@@ -1,0 +1,203 @@
+{
+  "api_base_url": "https://api.prmn.website",
+  "api_base_urls": ["https://api.prmn.website", "https://api.pevriqo.net", "https://api.pervilo.org", "https://api.pevio.xyz"],
+  "check_change_server_timeout_sec": 3,
+  "free_time_minutes": 20,
+  "guest_login_from_profile": false,
+  "hybrid_paywall_config": {
+    "localized_title": {
+      "ru": "Получи все возможности Перемен",
+      "en": "Get full access to Peremen features"
+    },
+    "features_position": "above_group",
+    "groups": [
+      {
+        "group_id": "device_1",
+        "is_visible": true,
+        "localized_title": {
+          "ru": "1 устройство",
+          "en": "1 device"
+        },
+        "features": [
+          {
+            "localized_title": {
+              "ru": "Безлимитное время и трафик",
+              "en": "Unlimited time and traffic"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Доступ к Госуслугам",
+              "en": "Access to Gosuslugi"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Информация о блокировках в реальном времени в пульсе рунета",
+              "en": "Real-time information about website blockings in the Runet Pulse"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Максимальная скорость",
+              "en": "Maximum speed"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Приоритетная поддержка",
+              "en": "Priority support"
+            }
+          }
+        ]
+      },
+      {
+        "group_id": "device_6",
+        "is_visible": true,
+        "localized_title": {
+          "ru": "6 устройств",
+          "en": "6 devices"
+        },
+        "features": [
+          {
+            "localized_title": {
+              "ru": "Безлимитное время и трафик",
+              "en": "Unlimited time and traffic"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Доступ к Госуслугам",
+              "en": "Access to Gosuslugi"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Информация о блокировках в реальном времени в пульсе рунета",
+              "en": "Real-time information about website blockings in the Runet Pulse"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Максимальная скорость",
+              "en": "Maximum speed"
+            }
+          },
+          {
+            "localized_title": {
+              "ru": "Приоритетная поддержка",
+              "en": "Priority support"
+            }
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "product_id": "premium_monthly",
+        "group_id": "device_1",
+        "localized_title": {
+          "ru": "Премиум на месяц",
+          "en": "Premium monthly"
+        }
+      },
+      {
+        "product_id": "premium_annual",
+        "is_default": true,
+        "group_id": "device_1",
+        "localized_title": {
+          "ru": "Премиум на год",
+          "en": "Premium annual"
+        }
+      },
+      {
+        "product_id": "premium_6_monthly",
+        "group_id": "device_6",
+        "localized_title": {
+          "ru": "Премиум на месяц",
+          "en": "Premium monthly"
+        }
+      },
+      {
+        "product_id": "premium_6_annual",
+        "is_default": true,
+        "group_id": "device_6",
+        "localized_title": {
+          "ru": "Премиум на год",
+          "en": "Premium annual"
+        }
+      }
+    ]
+  },
+  "hybrid_storefront_country_codes_android": [
+    "ru"
+  ],
+  "is_change_server_enabled": true,
+  "is_country_selector_enabled": false,
+  "is_hybrid_paywall_enabled": true,
+  "is_invite_code_on_login_enabled": false,
+  "is_quick_login_enabled": false,
+  "privacy_policy_url": "https://storage.googleapis.com/peremen/docs/privacy_policy.html",
+  "referral_program_config": {
+    "is_enabled": false,
+    "localized_title": {
+      "ru": "+30 дней доступа за друга",
+      "en": "+30 days of access for a friend"
+    },
+    "localized_subtitle": {
+      "ru": "Делись реферальным кодом с друзьями. Когда друг зарегистрируется по коду и оплатит тариф, ты получишь 30 дней дополнительного бесплатного доступа, а друг — 31 день",
+      "en": "Share your referral code with your friends. When a friend signs up with your code and pays for a plan, you’ll get 30 extra days of free access, and your friend will get 31 days."
+    },
+    "localized_sharing_text_template": {
+      "ru": "Лови 31 день бесплатного доступа в Перемен при оплате тарифа!\n\nСкачай приложение и введи код:\n{invite_code}\nСкачать здесь: {sharing_link}",
+      "en": "Get 31 days of free access to Peremen when you pay for a plan!\n\nDownload the app and enter the code:\n{invite_code}\nDownload here: {sharing_link}"
+    },
+    "sharing_link": "https://peremen.app/"
+  },
+  "support_chat_url": "https://peremen.app/landing/support",
+  "support_email": "help@peremen.app",
+  "terms_of_use_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "tg_bot": "vpn_peremen_ops_bot",
+  "tg_channel": "vpn_peremen",
+  "tg_key_bot": "vpn_peremen_ops_bot",
+  "update_config_android": {
+    "available_version": "0.0.0.0",
+    "available_update_localized_text": {
+      "en": "Update your app",
+      "ru": "Обновите версию приложения"
+    },
+    "available_download_url": "",
+    "required_version": "0.0.0.0",
+    "required_update_localized_text": {
+      "en": "Required update",
+      "ru": "Требуется обновить версию приложения"
+    },
+    "required_download_url": ""
+  },
+  "vpn_connections_android": [
+    {
+      "title": "Я за границей",
+      "title_localized": {
+        "ru": "Я за границей",
+        "en": "I'm abroad"
+      },
+      "relative_path": "client-api/v1/download-awg-key?key_type=peremen_in",
+      "anonymous_path": "client-api/v1/download-anonymous-key?key_type=peremen_in",
+      "relative_path_vless": "vless-api/v1/download-vless-key?key_type=peremen_in",
+      "anonymous_relative_path_vless": "vless-api/v1/download-anonymous-vless-key?key_type=peremen_in",
+      "type_key": "abroad"
+    },
+    {
+      "title": "Я в России",
+      "title_localized": {
+        "ru": "Я в России",
+        "en": "I'm in Russia"
+      },
+      "relative_path": "client-api/v1/download-awg-key?key_type=peremen_out",
+      "anonymous_path": "client-api/v1/download-anonymous-key?key_type=peremen_out",
+      "relative_path_vless": "vless-api/v1/download-vless-key?key_type=peremen_out",
+      "anonymous_relative_path_vless": "vless-api/v1/download-anonymous-vless-key?key_type=peremen_out",
+      "type_key": "inside"
+    }
+  ]
+}
